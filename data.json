@@ -1,0 +1,786 @@
+[
+	{
+		"id": 734622,
+		"name": "Mosin 91/30",
+		"price": "4500",
+		"category": "Weapons",
+		"hidden": false,
+		"types": [
+			"Mosin9130"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734623,
+		"name": "SKS",
+		"price": "6000",
+		"category": "Weapons",
+		"hidden": false,
+		"types": [
+			"SKS"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734624,
+		"name": "KA-74 (5.45)",
+		"price": "9000",
+		"category": "Weapons",
+		"hidden": false,
+		"types": [
+			"AK74"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734625,
+		"name": "KA-M (7.62x39)",
+		"price": "12000",
+		"category": "Weapons",
+		"hidden": false,
+		"types": [
+			"AKM"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734626,
+		"name": "M4A1",
+		"price": "15000",
+		"category": "Weapons",
+		"hidden": false,
+		"types": [
+			"M4A1"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734627,
+		"name": "CR-527 Carbine",
+		"price": "7000",
+		"category": "Weapons",
+		"hidden": false,
+		"types": [
+			"CR527"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734628,
+		"name": "VSS Vintorez",
+		"price": "45000",
+		"category": "Weapons",
+		"hidden": false,
+		"types": [
+			"VSS"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734629,
+		"name": "7.62x54 Box (20)",
+		"price": "400",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Ammo_762x54"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734630,
+		"name": "7.62x39 Box (20)",
+		"price": "350",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Ammo_762x39"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734631,
+		"name": "5.45x39 Box (20)",
+		"price": "350",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Ammo_545x39"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734632,
+		"name": "5.56x45 Box (20)",
+		"price": "450",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Ammo_556x45"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734633,
+		"name": ".308 Win Box (20)",
+		"price": "500",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Ammo_308Win"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734634,
+		"name": "9x19mm Box (25)",
+		"price": "200",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Ammo_9x19"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734635,
+		"name": ".45 ACP Box (25)",
+		"price": "220",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Ammo_45ACP"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734636,
+		"name": "12ga Buckshot (10)",
+		"price": "300",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Ammo_12gaPellets"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734637,
+		"name": "STANAG 30Rnd",
+		"price": "900",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Mag_STANAG_30Rnd"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734638,
+		"name": "AK-74 30Rnd",
+		"price": "850",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Mag_AK74_30Rnd"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734639,
+		"name": "KA-M 30Rnd",
+		"price": "950",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Mag_AKM_30Rnd"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734640,
+		"name": "VSS 10Rnd",
+		"price": "1200",
+		"category": "Ammo",
+		"hidden": false,
+		"types": [
+			"Mag_VSS_10Rnd"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734641,
+		"name": "Canteen",
+		"price": "200",
+		"category": "Food & Water",
+		"hidden": false,
+		"types": [
+			"Canteen"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734642,
+		"name": "Water Bottle",
+		"price": "150",
+		"category": "Food & Water",
+		"hidden": false,
+		"types": [
+			"WaterBottle"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734643,
+		"name": "Spaghetti Can",
+		"price": "120",
+		"category": "Food & Water",
+		"hidden": false,
+		"types": [
+			"SpaghettiCan"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734644,
+		"name": "Tactical Bacon",
+		"price": "180",
+		"category": "Food & Water",
+		"hidden": false,
+		"types": [
+			"TacticalBaconCan"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734645,
+		"name": "Pipsi Soda",
+		"price": "80",
+		"category": "Food & Water",
+		"hidden": false,
+		"types": [
+			"SodaCan_Pipsi"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734646,
+		"name": "Bandage",
+		"price": "250",
+		"category": "Medical",
+		"hidden": false,
+		"types": [
+			"BandageDressing"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734647,
+		"name": "Epinephrine",
+		"price": "600",
+		"category": "Medical",
+		"hidden": false,
+		"types": [
+			"Epinephrine"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734648,
+		"name": "Morphine Auto-Injector",
+		"price": "900",
+		"category": "Medical",
+		"hidden": false,
+		"types": [
+			"Morphine"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734649,
+		"name": "Saline Bag IV",
+		"price": "1200",
+		"category": "Medical",
+		"hidden": false,
+		"types": [
+			"SalineBagIV"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734650,
+		"name": "Tetracycline",
+		"price": "500",
+		"category": "Medical",
+		"hidden": false,
+		"types": [
+			"TetracyclineAntibiotics"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734651,
+		"name": "Codeine",
+		"price": "400",
+		"category": "Medical",
+		"hidden": false,
+		"types": [
+			"CodeinePills"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734652,
+		"name": "Nails (70)",
+		"price": "800",
+		"category": "Base Building",
+		"hidden": false,
+		"types": [
+			"NailBox"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734653,
+		"name": "Sheet Metal",
+		"price": "1500",
+		"category": "Base Building",
+		"hidden": false,
+		"types": [
+			"MetalPlate"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734654,
+		"name": "4-Digit Combination Lock",
+		"price": "2500",
+		"category": "Base Building",
+		"hidden": false,
+		"types": [
+			"CombinationLock4"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734655,
+		"name": "Shovel",
+		"price": "700",
+		"category": "Base Building",
+		"hidden": false,
+		"types": [
+			"Shovel"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734656,
+		"name": "Hammer",
+		"price": "600",
+		"category": "Base Building",
+		"hidden": false,
+		"types": [
+			"Hammer"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734657,
+		"name": "Hacksaw",
+		"price": "650",
+		"category": "Base Building",
+		"hidden": false,
+		"types": [
+			"Hacksaw"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734658,
+		"name": "Pickaxe",
+		"price": "850",
+		"category": "Base Building",
+		"hidden": false,
+		"types": [
+			"Pickaxe"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734659,
+		"name": "Duct Tape",
+		"price": "500",
+		"category": "Base Building",
+		"hidden": false,
+		"types": [
+			"DuctTape"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734660,
+		"name": "ADA 4x4",
+		"price": "65000",
+		"category": "Vehicles",
+		"hidden": false,
+		"types": [
+			"OffroadHatchback"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734661,
+		"name": "Sarka 120",
+		"price": "55000",
+		"category": "Vehicles",
+		"hidden": false,
+		"types": [
+			"CivilianSedan"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734662,
+		"name": "Olga 24",
+		"price": "60000",
+		"category": "Vehicles",
+		"hidden": false,
+		"types": [
+			"Sedan_02"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734663,
+		"name": "M1025 Humvee",
+		"price": "150000",
+		"category": "Vehicles",
+		"hidden": false,
+		"types": [
+			"M1025"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734664,
+		"name": "Flag Pole Kit (for Base Ping)",
+		"price": "120000",
+		"category": "Prestige",
+		"hidden": false,
+		"types": [
+			"FlagPoleKit"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734665,
+		"name": "Night Vision Goggles",
+		"price": "80000",
+		"category": "Prestige",
+		"hidden": false,
+		"types": [
+			"NVGoggles"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734666,
+		"name": "Ghillie Suit (Woodland)",
+		"price": "50000",
+		"category": "Prestige",
+		"hidden": false,
+		"types": [
+			"GhillieSuit_Woodland"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734667,
+		"name": "Field Transceiver",
+		"price": "20000",
+		"category": "Prestige",
+		"hidden": false,
+		"types": [
+			"FieldTransceiver"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734668,
+		"name": "Car Battery",
+		"price": "4000",
+		"category": "Vehicle Parts",
+		"hidden": false,
+		"types": [
+			"CarBattery"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734669,
+		"name": "Spark Plug",
+		"price": "900",
+		"category": "Vehicle Parts",
+		"hidden": false,
+		"types": [
+			"SparkPlug"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	},
+	{
+		"id": 734670,
+		"name": "Headlight Bulb H7",
+		"price": "500",
+		"category": "Vehicle Parts",
+		"hidden": false,
+		"types": [
+			"HeadlightH7"
+		],
+		"required_role_ids": [],
+		"required_roles_all_required": false,
+		"rate_limit_enabled": true,
+		"rate_limit_is_global": false,
+		"rate_limit_amount": 5,
+		"rate_limit_window": 86400
+	}
+]
